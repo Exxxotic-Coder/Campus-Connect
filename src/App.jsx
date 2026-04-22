@@ -11,6 +11,7 @@ import MyPosts from './pages/MyPosts';
 import Chat from './pages/Chat';
 import Profile from './pages/Profile';
 import AdminSOSDashboard from './pages/AdminSOSDashboard';
+import Landing from './pages/Landing';
 
 function App() {
   return (
@@ -69,8 +70,8 @@ function App() {
           />
 
           {/* Default Route */}
-          <Route path="/" element={<Navigate to="/feed" replace />} />
-          <Route path="*" element={<Navigate to="/feed" replace />} />
+          <Route path="/" element={<Landing />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </AuthProvider>
     </Router>
